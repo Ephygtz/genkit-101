@@ -1,0 +1,36 @@
+{
+  "name": "genkit-101",
+  "version": "1.0.0",
+  "description": "firebase Genkit and TypeScript",
+  "keywords": [
+    "Genkit",
+    "AI",
+    "Typescript",
+    "agentic",
+    "ai"
+  ],
+  "homepage": "https://github.com/Ephygtz/genkit-101#readme",
+  "bugs": {
+    "url": "https://github.com/Ephygtz/genkit-101/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ephygtz/genkit-101.git"
+  },
+  "license": "ISC",
+  "author": "Ephraim",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@genkit-ai/google-genai": "^1.21.0",
+    "genkit": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.8.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
