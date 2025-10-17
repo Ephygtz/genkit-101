@@ -26,6 +26,7 @@
   },
   "dependencies": {
     "@genkit-ai/google-genai": "^1.21.0",
+    "dotenv": "^17.2.3",
     "genkit": "^1.21.0"
   },
   "devDependencies": {
